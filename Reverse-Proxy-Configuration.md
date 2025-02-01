@@ -1,4 +1,3 @@
-# Reverse Proxy Configuration
 A correct reverse proxy configuration is recommended to use this extension.
 
 ## Traefik
