@@ -4,14 +4,16 @@ A correct reverse proxy configuration is recommended to use this extension.
 
 
 ### Labels
+This configuration has been tested, and **works**.
 ```yaml
-      - traefik.http.middlewares.cors.headers.accesscontrolallowmethods=GET,POST,DELETE
-      - traefik.http.middlewares.cors.headers.accesscontrolallowheaders=origin,
-        X-API-Key, content-type, x-requested-with, accept
-      - traefik.http.middlewares.cors.headers.accesscontrolalloworiginlist=*
-      - traefik.http.middlewares.cors.headers.addvaryheader=true
-      - traefik.http.middlewares.cors.headers.accesscontrolmaxage=100
-      - traefik.http.routers.chhoto-url-https.middlewares=cors
+labels:
+  # ...Your preexisting configuration
+  - traefik.http.middlewares.cors.headers.accesscontrolallowmethods=GET,POST,DELETE
+  - traefik.http.middlewares.cors.headers.accesscontrolallowheaders=origin, X-API-Key, content-type, x-requested-with, accept
+  - traefik.http.middlewares.cors.headers.accesscontrolalloworiginlist=*
+  - traefik.http.middlewares.cors.headers.addvaryheader=true
+  - traefik.http.middlewares.cors.headers.accesscontrolmaxage=100
+  - traefik.http.routers.chhoto-url-https.middlewares=cors
 ```
 
 ### YAML
